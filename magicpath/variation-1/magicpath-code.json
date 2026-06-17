@@ -1,0 +1,57 @@
+{
+  "mode": "edit",
+  "componentId": "417782493559795712",
+  "projectId": "417781971956154368",
+  "selectedRevisionId": "417782493559795713",
+  "jobId": "387608292274360320-external-agent-417783267132076032",
+  "generatedName": "fancy-winter-9702",
+  "name": "Variation 1 — Editorial Split Hero",
+  "dimensions": {
+    "width": 1440,
+    "height": 3200
+  },
+  "selectedImages": [],
+  "editableFiles": [
+    {
+      "path": "assets/aerial-estate.png",
+      "sha256": "8dac9982c2767e3f9344c73f7593104065aeeb5e53684686ae830c3490524e55"
+    },
+    {
+      "path": "assets/bedroom-suite.png",
+      "sha256": "955ab0853c58450c4a747f739ad94e2456077d6ad21f3a3801c7bde52583ba47"
+    },
+    {
+      "path": "assets/courtyard-bw.png",
+      "sha256": "7f6230af906776e0831569c0a1514a91a5f64b1cc2c693744664a9714e4c3fc4"
+    },
+    {
+      "path": "assets/hero-coastal.png",
+      "sha256": "91a6a77d1138d062d8b4a8aa972cfb7a114c222bfe5e03b578570f13c0b52b09"
+    },
+    {
+      "path": "assets/interior-lounge.png",
+      "sha256": "b8de93eb944b8ae7ba9324abbb99d5b77c9b4ad9df9f152835cc0f939d2f19e8"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "9b958feb93c10c468ad770728fcf4c8584927bae7eca3dce0d0cfcb209e1477e"
+    },
+    {
+      "path": "src/components/generated/BookingWidget.tsx",
+      "sha256": "7ca2d13277bde414959084964bd585b55d8c2704a90d05eca6dd6d421c9042ae"
+    },
+    {
+      "path": "src/components/generated/DatePicker.tsx",
+      "sha256": "3a469b96712bbfc2f5dcb7cafb69d4f51dbb7a90088c6534e01f475fb3c36ad6"
+    },
+    {
+      "path": "src/components/generated/Variation1EditorialSplitHero.tsx",
+      "sha256": "03387d051b73ab8dd060d740a64fd4e379a0d1045ad1b386fd2a9950b2679795"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "35940110fc57943c5d0f188626be6d0cec413da9fd5205bc2f4428df1bd8cfbb"
+    }
+  ],
+  "baseRevisionId": "417782493559795713"
+}

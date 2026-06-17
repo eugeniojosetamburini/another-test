@@ -1,0 +1,53 @@
+{
+  "mode": "edit",
+  "componentId": "417782503840047104",
+  "projectId": "417781971956154368",
+  "selectedRevisionId": "417786599590469632",
+  "baseRevisionId": "417786599590469632",
+  "jobId": "387608292274360320-external-agent-417786638534598656",
+  "generatedName": "clever-cloud-6053",
+  "name": "Variation 3 — Dark Editorial",
+  "selectedImages": [],
+  "editableFiles": [
+    {
+      "path": "assets/aerial-estate.png",
+      "sha256": "8dac9982c2767e3f9344c73f7593104065aeeb5e53684686ae830c3490524e55"
+    },
+    {
+      "path": "assets/bedroom-suite.png",
+      "sha256": "955ab0853c58450c4a747f739ad94e2456077d6ad21f3a3801c7bde52583ba47"
+    },
+    {
+      "path": "assets/courtyard-bw.png",
+      "sha256": "7f6230af906776e0831569c0a1514a91a5f64b1cc2c693744664a9714e4c3fc4"
+    },
+    {
+      "path": "assets/hero-coastal.png",
+      "sha256": "91a6a77d1138d062d8b4a8aa972cfb7a114c222bfe5e03b578570f13c0b52b09"
+    },
+    {
+      "path": "assets/interior-lounge.png",
+      "sha256": "b8de93eb944b8ae7ba9324abbb99d5b77c9b4ad9df9f152835cc0f939d2f19e8"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "42e01e0f247f938de4d461c20b2c3c4079970676d7f75e2ae6b4c0830a484333"
+    },
+    {
+      "path": "src/components/generated/BookingWidget.tsx",
+      "sha256": "4d8ea521fa0d6bbc302c46161b8fdb8147a2646990150123ec9bc54633ce9be4"
+    },
+    {
+      "path": "src/components/generated/DatePicker.tsx",
+      "sha256": "c7044fe69be9202ab79719e6b8fa8aa610690a40175af1756c40b09c58243e47"
+    },
+    {
+      "path": "src/components/generated/Variation3DarkEditorial.tsx",
+      "sha256": "5ceee23195e697d8d48d445dca770bcd4ee97b8a395be436891ee79f7655eda8"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "c780cfa377ab7616d99557d3e78f14396f59270c10ab268f18c66dcc6648585e"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "mode": "edit",
+  "componentId": "417782498840449024",
+  "projectId": "417781971956154368",
+  "selectedRevisionId": "417782498840449025",
+  "jobId": "387608292274360320-external-agent-417783369850564608",
+  "generatedName": "calm-village-8426",
+  "name": "Variation 2 — Conversion Classic",
+  "dimensions": {
+    "width": 1440,
+    "height": 3600
+  },
+  "selectedImages": [],
+  "editableFiles": [
+    {
+      "path": "assets/aerial-estate.png",
+      "sha256": "8dac9982c2767e3f9344c73f7593104065aeeb5e53684686ae830c3490524e55"
+    },
+    {
+      "path": "assets/bedroom-suite.png",
+      "sha256": "955ab0853c58450c4a747f739ad94e2456077d6ad21f3a3801c7bde52583ba47"
+    },
+    {
+      "path": "assets/courtyard-bw.png",
+      "sha256": "7f6230af906776e0831569c0a1514a91a5f64b1cc2c693744664a9714e4c3fc4"
+    },
+    {
+      "path": "assets/hero-coastal.png",
+      "sha256": "91a6a77d1138d062d8b4a8aa972cfb7a114c222bfe5e03b578570f13c0b52b09"
+    },
+    {
+      "path": "assets/interior-lounge.png",
+      "sha256": "b8de93eb944b8ae7ba9324abbb99d5b77c9b4ad9df9f152835cc0f939d2f19e8"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "e73b5053a53ca6570c0850554a6cac9331cf287988d580b1ca0724032d5fa116"
+    },
+    {
+      "path": "src/components/generated/BookingWidget.tsx",
+      "sha256": "7ca2d13277bde414959084964bd585b55d8c2704a90d05eca6dd6d421c9042ae"
+    },
+    {
+      "path": "src/components/generated/DatePicker.tsx",
+      "sha256": "3a469b96712bbfc2f5dcb7cafb69d4f51dbb7a90088c6534e01f475fb3c36ad6"
+    },
+    {
+      "path": "src/components/generated/Variation2ConversionClassic.tsx",
+      "sha256": "dcff969451ccb730272e7e263f34bf6a1b4c540196ad7236703ff29d9c98a29e"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "35940110fc57943c5d0f188626be6d0cec413da9fd5205bc2f4428df1bd8cfbb"
+    }
+  ],
+  "baseRevisionId": "417782498840449025"
+}
